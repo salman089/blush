@@ -1,0 +1,25 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+keystore.properties
+signing/
+
+# Local tools and generated output
+.kotlin/
+.impeccable/
+graphify-out/
+release/
+
+# Private working notes (kept on this machine only)
+PLAN.md
+PRODUCT.md
+DESIGN.md
+RELEASE.md
