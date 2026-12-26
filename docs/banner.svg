@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Blush, a drawing and coloring studio for Android">
+  <rect width="1280" height="400" rx="32" fill="#6B1136"/>
+  <path d="M760 420 C 850 250, 940 380, 1030 230 S 1190 40, 1320 110" fill="none" stroke="#A81D53" stroke-width="64" stroke-linecap="round"/>
+  <path d="M800 440 C 900 320, 990 410, 1090 300 S 1210 190, 1320 230" fill="none" stroke="#F27AA5" stroke-width="22" stroke-linecap="round" opacity="0.85"/>
+  <rect x="88" y="128" width="144" height="144" rx="36" fill="#FFF5F8"/>
+  <g transform="translate(112 152) scale(4)">
+    <path fill="#6B1136" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09V21.35z"/>
+    <path fill="#A81D53" d="M12 5.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+  </g>
+  <text x="276" y="208" font-family="'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="104" font-weight="800" fill="#FFF5F8" letter-spacing="-2">Blush</text>
+  <text x="280" y="262" font-family="'Plus Jakarta Sans', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="500" fill="#F0C3D4">A calm drawing and coloring studio for Android</text>
+</svg>
